@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUX FLOOR | Elite Vinyl Polyester Flake & Epoxy Systems</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@200;400;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        :root {
+            --gold: #C5A059;
+            --black: #050505;
+            --whatsapp-green: #25D366;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: var(--black); color: white; overflow-x: hidden; }
+        h1, h2, .luxury-font { font-family: 'Cinzel', serif; }
+        .gold-text { background: linear-gradient(to right, #C5A059, #F9F1D1, #846733); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .card-hover:hover .card-line { width: 100%; transition: width 0.5s ease; }
+        
+        .review-slide {
+            transition: opacity 1s ease-in-out;
+            opacity: 0;
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            pointer-events: none;
+        }
+        .review-slide.active { opacity: 1; position: relative; pointer-events: auto; }
+    </style>
+</head>
+<body>
+
+    <div class="fixed inset-0 border-[15px] border-[#C5A059]/10 pointer-events-none z-50"></div>
+
+    <nav class="fixed w-full z-40 mix-blend-difference px-6 md:px-10 py-8 flex justify-between items-center bg-black/20 backdrop-blur-sm">
+        <div class="text-2xl md:text-3xl font-bold tracking-[0.3em] luxury-font text-white uppercase">Lux Floor</div>
+        <div class="space-x-8 lg:space-x-12 hidden lg:flex text-[10px] tracking-[0.4em] uppercase font-light items-center text-white">
+            <a href="#about" class="hover:text-[#C5A059] transition">The Concept</a>
+            <a href="#portfolio" class="hover:text-[#C5A059] transition">Portfolio</a>
+            <a href="#reviews" class="hover:text-[#C5A059] transition">Reviews</a>
+            <a href="https://wa.me/+14074617577?text=Hi%20Lux%20Floor,%20I%20would%20like%20to%20request%20a%20free%20quote%20for%20a%20flooring%20project." class="bg-[#C5A059] text-black px-6 py-2 font-bold hover:bg-white transition duration-300">Get a Quote</a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex flex-col lg:flex-row items-center justify-between px-6 md:px-20 pt-32 pb-20 bg-black overflow-hidden">
+        <div class="relative z-10 max-w-4xl lg:w-3/5">
+            <p class="text-[#C5A059] tracking-[0.5em] uppercase text-xs mb-6">Established Excellence</p>
+            <h1 class="text-5xl md:text-8xl leading-[0.9] mb-10 tracking-tighter uppercase">
+                UNCOMPROMISED <br> <span class="gold-text">DURABILITY.</span>
+            </h1>
+            <div class="flex flex-col md:flex-row md:items-center gap-10">
+                <a href="https://wa.me/+14074617577?text=Hi%20Lux%20Floor,%20I%20would%20like%20to%20request%20a%20free%20quote%20for%20a%20flooring%20project." class="group relative px-12 py-5 border border-[#C5A059] overflow-hidden inline-block text-center text-white">
+                    <span class="relative z-10 text-[10px] tracking-[0.3em] uppercase group-hover:text-black transition-colors duration-500">Get a Free Quote</span>
+                    <div class="absolute inset-0 bg-[#C5A059] translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+                </a>
+                <p class="text-gray-400 max-w-xs text-sm font-light leading-relaxed">
+                    Premium <strong>Vinyl Polyester Flake & Epoxy</strong> systems. Transforming any area into a luxury statement.
+                </p>
+            </div>
+        </div>
+        <div class="relative z-10 lg:w-2/5 flex justify-center items-center mt-20 lg:mt-0">
+            <img src="logo.jpeg" alt="Lux Floor Logo" class="w-full max-w-sm drop-shadow-[0_0_30px_rgba(197,160,89,0.3)] animate-[pulse_4s_infinite]">
+        </div>
+    </section>
+
+    <section id="about" class="py-32 px-10 grid lg:grid-cols-2 gap-20 items-center bg-[#050505]">
+        <div class="relative flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-[500px] h-[500px] border border-white/5 overflow-hidden">
+                <img src="imagem-about.jpeg" alt="Luxury Coating" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000">
+                <div class="absolute -bottom-4 -right-4 w-full h-full border border-[#C5A059]/20 -z-10"></div>
+            </div>
+        </div>
+        <div>
+            <h2 class="text-4xl md:text-6xl mb-10 leading-tight uppercase">Mastering <span class="italic text-[#C5A059]">Surfaces.</span></h2>
+            <p class="text-gray-400 text-lg font-light leading-loose mb-8">
+                Our exclusive <strong>Vinyl Polyester Flake & Epoxy</strong> systems are UV resistant, chemical-proof, and designed to turn concrete into art.
+            </p>
+            <div class="grid grid-cols-2 gap-8 py-8 border-t border-white/10">
+                <div><span class="block text-2xl gold-text mb-2">1 Day</span><span class="text-[10px] uppercase tracking-widest text-gray-500">Fast Install</span></div>
+                <div><span class="block text-2xl gold-text mb-2">Resistant</span><span class="text-[10px] uppercase tracking-widest text-gray-500">UV & Slip Protected</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 bg-[#0a0a0a]">
+        <div class="px-10 mb-20"><h2 class="text-5xl tracking-tighter uppercase">Our <span class="gold-text italic">Work.</span></h2></div>
+        <div class="flex overflow-x-auto space-x-8 px-10 pb-10 no-scrollbar cursor-grab active:cursor-grabbing">
+            <div class="min-w-[300px] md:min-w-[450px] group card-hover">
+                <div class="overflow-hidden mb-6 h-[500px] border border-white/5">
+                    <img src="garagem.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="w-8 h-[1px] bg-[#C5A059] mb-4 card-line"></div>
+                <h3 class="text-xl luxury-font uppercase">Garage Sanctuaries</h3>
+            </div>
+            <div class="min-w-[300px] md:min-w-[450px] group card-hover">
+                <div class="overflow-hidden mb-6 h-[500px] border border-white/5">
+                    <img src="piscina.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="w-8 h-[1px] bg-[#C5A059] mb-4 card-line"></div>
+                <h3 class="text-xl luxury-font uppercase">Bespoke Pool Decks</h3>
+            </div>
+            <div class="min-w-[300px] md:min-w-[450px] group card-hover">
+                <div class="overflow-hidden mb-6 h-[500px] border border-white/5">
+                    <img src="patio.jpeg" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                </div>
+                <div class="w-8 h-[1px] bg-[#C5A059] mb-4 card-line"></div>
+                <h3 class="text-xl luxury-font uppercase">Modern Patio Living</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-32 bg-white text-black text-center px-10 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto min-h-[350px] flex items-center justify-center relative">
+            <button onclick="prevSlide()" class="absolute left-0 md:-left-20 hover:text-[#C5A059] transition z-20"><i data-lucide="chevron-left" class="w-12 h-12"></i></button>
+            <button onclick="nextSlide()" class="absolute right-0 md:-right-20 hover:text-[#C5A059] transition z-20"><i data-lucide="chevron-right" class="w-12 h-12"></i></button>
+            <div id="slider" class="relative w-full">
+                <div class="review-slide active">
+                    <h2 class="text-2xl md:text-4xl font-light italic leading-snug">"The Vinyl Polyester Flake finish is absolutely stunning. It completely transformed our estate."</h2>
+                    <p class="mt-10 tracking-[0.3em] uppercase text-xs font-bold">— Robert V., Orlando</p>
+                </div>
+                <div class="review-slide">
+                    <h2 class="text-2xl md:text-4xl font-light italic leading-snug">"Fast, clean, and the gold accents in the floor match our luxury home perfectly."</h2>
+                    <p class="mt-10 tracking-[0.3em] uppercase text-xs font-bold">— Marcus G., Florida</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/+14074617577?text=Hi%20Lux%20Floor,%20I%20would%20like%20to%20request%20a%20free%20quote%20for%20a%20flooring%20project." target="_blank" class="fixed bottom-8 right-8 z-[60] bg-[#25D366] text-white px-5 py-4 rounded-full shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:bg-[#128C7E] hover:scale-105 transition-all duration-300 flex items-center gap-3 group">
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 ease-in-out whitespace-nowrap text-sm font-bold">Chat on WhatsApp</span>
+        <i data-lucide="message-circle" class="w-6 h-6 fill-white"></i>
+    </a>
+
+    <footer class="py-20 px-10 border-t border-white/5 bg-black text-center text-gray-500 uppercase">
+        <div class="text-3xl font-bold tracking-[0.4em] luxury-font gold-text mb-6">Lux Floor</div>
+        <p class="text-[8px] tracking-[0.5em]">© 2026 LUX FLOOR INTERNATIONAL | VINYL POLYESTER FLAKE SPECIALISTS</p>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.review-slide');
+        function showSlide(index) {
+            slides.forEach(s => { s.classList.remove('active'); s.style.display = 'none'; });
+            slides[index].style.display = 'flex';
+            setTimeout(() => slides[index].classList.add('active'), 50);
+        }
+        function nextSlide() { currentSlide = (currentSlide + 1) % slides.length; showSlide(currentSlide); }
+        function prevSlide() { currentSlide = (currentSlide - 1 + slides.length) % slides.length; showSlide(currentSlide); }
+        setInterval(nextSlide, 6000);
+        slides.forEach((s, i) => { if(i !== 0) s.style.display = 'none'; });
+    </script>
+</body>
+</html>
